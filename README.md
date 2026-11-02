@@ -11,7 +11,7 @@
 
 - 👨‍💻 All of my projects are available at <a href = "https://patrasayan.github.io/" target="blank"> patrasayan.github.io </a>
 
-- 💬 Ask me about **Omics data analysis**
+- 💬 Ask me about **Computartional Biology and Health Informatics**
 
 - 📫 How to reach me **patrasayan2024@gmail.com**
 
