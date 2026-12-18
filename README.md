@@ -50,8 +50,9 @@
 
 <div align="center">
   
-![](https://github-readme-stats.vercel.app/api?username=PatraSayan&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=PatraSayan&theme=dark&hide_border=false)<br/>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=PatraSayan&show_icons=true&theme=dark&hide_border=false&include_all_commits=true)
+
+![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=PatraSayan&theme=dark&hide_border=false)
 
 
 <img src="./img/gif2_github.gif" alt="patrasayan" width="300"/>
